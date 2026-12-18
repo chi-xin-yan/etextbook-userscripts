@@ -1,18 +1,18 @@
 # 教材下载油猴脚本
 
-面向两个平台的教材下载助手，通过 [Tampermonkey](https://www.tampermonkey.net/)、[Violentmonkey](https://violentmonkey.github.io/) 等脚本管理器运行。
+面向两个平台的教材下载助手，可通过[Tampermonkey](https://www.tampermonkey.net/)、[Violentmonkey](https://violentmonkey.github.io/)、Stay等用户脚本管理器运行。
 
 ## 脚本一览
 
 | 脚本 | 适用站点 | 主要功能 |
 | --- | --- | --- |
-| [“国家中小学智慧教育平台”教材下载助手](./“国家中小学智慧教育平台”教材下载助手.user.js) | basic.smartedu.cn | 下载整本教材 PDF，下载中可取消 |
-| [“上海市数字教材”网站优化+教材下载助手](./“上海市数字教材”网站优化+教材下载助手.user.js) | sh.etextbook.cn | 书架打开更快；下载整本教材 PDF，下载中可取消 |
+| [“国家中小学智慧教育平台”教材下载助手](./“国家中小学智慧教育平台”教材下载助手.user.js) | basic.smartedu.cn | 下载整本教材PDF，下载中可取消 |
+| [“上海市数字教材”网站优化+教材下载助手](./“上海市数字教材”网站优化+教材下载助手.user.js) | sh.etextbook.cn | 书架打开更快；下载整本教材PDF，下载中可取消 |
 
 ## 安装
 
-1. 浏览器安装一个用户脚本管理器（推荐 Tampermonkey 或 Violentmonkey）。
-2. 打开脚本管理器控制面板，新建脚本并粘贴对应 `.user.js` 的全部内容，保存即可；也可以直接导入本地 `.user.js` 文件。
+1. 浏览器安装一个用户脚本管理器。
+2. 打开脚本管理器控制面板，新建脚本并粘贴对应`.user.js`的全部内容，保存即可；也可以直接导入本地`.user.js`文件。
 
 ## 使用说明
 
@@ -21,4 +21,4 @@
 
 ## 许可
 
-本项目基于 [MIT 许可证](./LICENSE) 开源。
+本项目基于[MIT 许可证](./LICENSE)开源。
