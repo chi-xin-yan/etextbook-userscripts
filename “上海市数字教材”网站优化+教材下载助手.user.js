@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         “上海市数字教材”网站优化+教材下载助手
 // @namespace    上海市数字教材PDF下载
-// @version      1.20.7
+// @version      1.20.8
 // @description  让上海市数字教材书架再次打开更快，并标示教材上架日期；可从书架或阅读器下载整本教材 PDF，查看下载进度并在下载中取消。文件名自动包含教材名称、ISBN 和版本日期。
 // @author       池心砚
 // @match        https://sh.etextbook.cn/*
@@ -11,13 +11,15 @@
 // @connect      operator-api.sh-genius.cn
 // @connect      cdn.sh-genius.cn
 // @connect      sh-genius-web-file-prod.oss-cn-shanghai.aliyuncs.com
+// @updateURL    https://raw.githubusercontent.com/chi-xin-yan/etextbook-download-userscripts/main/%E2%80%9C%E4%B8%8A%E6%B5%B7%E5%B8%82%E6%95%B0%E5%AD%97%E6%95%99%E6%9D%90%E2%80%9D%E7%BD%91%E7%AB%99%E4%BC%98%E5%8C%96%2B%E6%95%99%E6%9D%90%E4%B8%8B%E8%BD%BD%E5%8A%A9%E6%89%8B.user.js
+// @downloadURL  https://raw.githubusercontent.com/chi-xin-yan/etextbook-download-userscripts/main/%E2%80%9C%E4%B8%8A%E6%B5%B7%E5%B8%82%E6%95%B0%E5%AD%97%E6%95%99%E6%9D%90%E2%80%9D%E7%BD%91%E7%AB%99%E4%BC%98%E5%8C%96%2B%E6%95%99%E6%9D%90%E4%B8%8B%E8%BD%BD%E5%8A%A9%E6%89%8B.user.js
 // @run-at       document-start
 // ==/UserScript==
 
 (function () {
     'use strict';
 
-    var VERSION = '1.20.7';
+    var VERSION = '1.20.8';
     var API = 'https://appsupport.sh-genius.cn';
     var APP_ID = 'Cm898ZMkxo7OlBlO';
     var SECURITY_KEY = 'e3YCNDTCzmB6fvRC';

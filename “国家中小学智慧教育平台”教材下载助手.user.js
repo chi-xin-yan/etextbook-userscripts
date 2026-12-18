@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         “国家中小学智慧教育平台”教材下载助手
 // @namespace    国家中小学智慧教育平台教材下载
-// @version      2.6.6
+// @version      2.6.7
 // @description  在教材列表页和教材详情页提供整本教材 PDF 下载，文件名自动使用教材标题。代理下载时显示实时进度与阶段并支持取消，也可切换为浏览器下载器模式。
 // @author       池心砚
 // @match        https://basic.smartedu.cn/*
@@ -12,6 +12,8 @@
 // @connect      r2-ndr.ykt.cbern.com.cn
 // @connect      r3-ndr.ykt.cbern.com.cn
 // @connect      s-file-1.ykt.cbern.com.cn
+// @updateURL    https://raw.githubusercontent.com/chi-xin-yan/etextbook-download-userscripts/main/%E2%80%9C%E5%9B%BD%E5%AE%B6%E4%B8%AD%E5%B0%8F%E5%AD%A6%E6%99%BA%E6%85%A7%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0%E2%80%9D%E6%95%99%E6%9D%90%E4%B8%8B%E8%BD%BD%E5%8A%A9%E6%89%8B.user.js
+// @downloadURL  https://raw.githubusercontent.com/chi-xin-yan/etextbook-download-userscripts/main/%E2%80%9C%E5%9B%BD%E5%AE%B6%E4%B8%AD%E5%B0%8F%E5%AD%A6%E6%99%BA%E6%85%A7%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0%E2%80%9D%E6%95%99%E6%9D%90%E4%B8%8B%E8%BD%BD%E5%8A%A9%E6%89%8B.user.js
 // @run-at       document-idle
 // @grant        GM_download
 // @grant        GM_registerMenuCommand
@@ -22,7 +24,7 @@
 (function () {
     'use strict';
 
-    var VERSION = '2.6.6';
+    var VERSION = '2.6.7';
     var LOG_PREFIX = '[教材下载 v' + VERSION + '] ';
     // 双通道日志：① 沙箱自身 console（桌面 Tampermonkey 等）；② 动态 <script> 在页面
     // 主世界打日志——iOS 的 Userscripts/Stay 把脚本隔离在沙箱里，其 console 不进页面，
