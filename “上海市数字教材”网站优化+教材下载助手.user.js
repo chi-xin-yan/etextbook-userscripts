@@ -11,8 +11,8 @@
 // @connect      operator-api.sh-genius.cn
 // @connect      cdn.sh-genius.cn
 // @connect      sh-genius-web-file-prod.oss-cn-shanghai.aliyuncs.com
-// @updateURL    https://raw.githubusercontent.com/chi-xin-yan/etextbook-download-userscripts/main/%E2%80%9C%E4%B8%8A%E6%B5%B7%E5%B8%82%E6%95%B0%E5%AD%97%E6%95%99%E6%9D%90%E2%80%9D%E7%BD%91%E7%AB%99%E4%BC%98%E5%8C%96%2B%E6%95%99%E6%9D%90%E4%B8%8B%E8%BD%BD%E5%8A%A9%E6%89%8B.user.js
-// @downloadURL  https://raw.githubusercontent.com/chi-xin-yan/etextbook-download-userscripts/main/%E2%80%9C%E4%B8%8A%E6%B5%B7%E5%B8%82%E6%95%B0%E5%AD%97%E6%95%99%E6%9D%90%E2%80%9D%E7%BD%91%E7%AB%99%E4%BC%98%E5%8C%96%2B%E6%95%99%E6%9D%90%E4%B8%8B%E8%BD%BD%E5%8A%A9%E6%89%8B.user.js
+// @updateURL    https://raw.githubusercontent.com/chi-xin-yan/etextbook-userscripts/main/%E2%80%9C%E4%B8%8A%E6%B5%B7%E5%B8%82%E6%95%B0%E5%AD%97%E6%95%99%E6%9D%90%E2%80%9D%E7%BD%91%E7%AB%99%E4%BC%98%E5%8C%96%2B%E6%95%99%E6%9D%90%E4%B8%8B%E8%BD%BD%E5%8A%A9%E6%89%8B.user.js
+// @downloadURL  https://raw.githubusercontent.com/chi-xin-yan/etextbook-userscripts/main/%E2%80%9C%E4%B8%8A%E6%B5%B7%E5%B8%82%E6%95%B0%E5%AD%97%E6%95%99%E6%9D%90%E2%80%9D%E7%BD%91%E7%AB%99%E4%BC%98%E5%8C%96%2B%E6%95%99%E6%9D%90%E4%B8%8B%E8%BD%BD%E5%8A%A9%E6%89%8B.user.js
 // @run-at       document-start
 // ==/UserScript==
 

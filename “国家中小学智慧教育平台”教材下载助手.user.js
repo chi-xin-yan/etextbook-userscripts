@@ -12,8 +12,8 @@
 // @connect      r2-ndr.ykt.cbern.com.cn
 // @connect      r3-ndr.ykt.cbern.com.cn
 // @connect      s-file-1.ykt.cbern.com.cn
-// @updateURL    https://raw.githubusercontent.com/chi-xin-yan/etextbook-download-userscripts/main/%E2%80%9C%E5%9B%BD%E5%AE%B6%E4%B8%AD%E5%B0%8F%E5%AD%A6%E6%99%BA%E6%85%A7%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0%E2%80%9D%E6%95%99%E6%9D%90%E4%B8%8B%E8%BD%BD%E5%8A%A9%E6%89%8B.user.js
-// @downloadURL  https://raw.githubusercontent.com/chi-xin-yan/etextbook-download-userscripts/main/%E2%80%9C%E5%9B%BD%E5%AE%B6%E4%B8%AD%E5%B0%8F%E5%AD%A6%E6%99%BA%E6%85%A7%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0%E2%80%9D%E6%95%99%E6%9D%90%E4%B8%8B%E8%BD%BD%E5%8A%A9%E6%89%8B.user.js
+// @updateURL    https://raw.githubusercontent.com/chi-xin-yan/etextbook-userscripts/main/%E2%80%9C%E5%9B%BD%E5%AE%B6%E4%B8%AD%E5%B0%8F%E5%AD%A6%E6%99%BA%E6%85%A7%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0%E2%80%9D%E6%95%99%E6%9D%90%E4%B8%8B%E8%BD%BD%E5%8A%A9%E6%89%8B.user.js
+// @downloadURL  https://raw.githubusercontent.com/chi-xin-yan/etextbook-userscripts/main/%E2%80%9C%E5%9B%BD%E5%AE%B6%E4%B8%AD%E5%B0%8F%E5%AD%A6%E6%99%BA%E6%85%A7%E6%95%99%E8%82%B2%E5%B9%B3%E5%8F%B0%E2%80%9D%E6%95%99%E6%9D%90%E4%B8%8B%E8%BD%BD%E5%8A%A9%E6%89%8B.user.js
 // @run-at       document-idle
 // @grant        GM_download
 // @grant        GM_registerMenuCommand
